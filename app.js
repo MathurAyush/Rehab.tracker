@@ -765,3 +765,4 @@ document.addEventListener('DOMContentLoaded', init);
 // exercise data
 // localStorage
 // progress ring
+// calendar view
