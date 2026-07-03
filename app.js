@@ -767,3 +767,4 @@ document.addEventListener('DOMContentLoaded', init);
 // progress ring
 // calendar view
 // streak logic
+// stats screen
