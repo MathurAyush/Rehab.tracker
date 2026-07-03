@@ -768,3 +768,4 @@ document.addEventListener('DOMContentLoaded', init);
 // calendar view
 // streak logic
 // stats screen
+// habits
