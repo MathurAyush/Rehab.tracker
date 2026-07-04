@@ -770,3 +770,4 @@ document.addEventListener('DOMContentLoaded', init);
 // stats screen
 // habits
 // motivation wall
+// celebration animation
