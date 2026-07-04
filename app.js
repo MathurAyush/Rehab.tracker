@@ -769,3 +769,4 @@ document.addEventListener('DOMContentLoaded', init);
 // streak logic
 // stats screen
 // habits
+// motivation wall
