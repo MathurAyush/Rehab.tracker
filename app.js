@@ -771,3 +771,4 @@ document.addEventListener('DOMContentLoaded', init);
 // habits
 // motivation wall
 // celebration animation
+// rest day
