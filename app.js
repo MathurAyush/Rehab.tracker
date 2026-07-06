@@ -772,3 +772,4 @@ document.addEventListener('DOMContentLoaded', init);
 // motivation wall
 // celebration animation
 // rest day
+// polish
