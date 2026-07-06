@@ -773,3 +773,4 @@ document.addEventListener('DOMContentLoaded', init);
 // celebration animation
 // rest day
 // polish
+// period logic
